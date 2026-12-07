@@ -1,6 +1,8 @@
 # syntax=docker/dockerfile:1
 FROM python:3.13-alpine
 
+# Datum erhöhen, damit der Build-Cache apk upgrade nicht überspringt
+ARG APK_REFRESH=2026-12-07
 RUN apk upgrade --no-cache
 
 WORKDIR /app
