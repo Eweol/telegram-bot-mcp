@@ -2,7 +2,7 @@
 FROM python:3.13-alpine
 
 # Datum erhöhen, damit der Build-Cache apk upgrade nicht überspringt
-ARG APK_REFRESH=2026-12-18b
+ARG APK_REFRESH=2026-12-22
 RUN apk upgrade --no-cache
 
 WORKDIR /app
